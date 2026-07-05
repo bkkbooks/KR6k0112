@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0112_000.yaml, hash: 'sha256:438f9271f080329cc3ee10f2f7510ad7029ae47b29aef120cea38e48259e2ce8'}
-  - {seq: 1, filename: KR6k0112_001.yaml, hash: 'sha256:39cc5d23d6743867e10594dc0d711bb60bd921e7aee2072a6e90bf70e276b502'}
+  - {seq: 1, filename: KR6k0112_001.yaml, hash: 'sha256:c6c0685f21c53cabaac2ea304407ff1d537d01fbf24f768387f4c9e518fe2f0f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0112_001.markers.yaml, hash: 'sha256:33fb8832259a68f05226800977a6813a09939a08292ff41e84ea2482a6b0ed09'}
+  - {seq: 0, role: markers, filename: assets/KR6k0112_000.markers.yaml, hash: 'sha256:4e43ff741c0e8609b78b236a0bbd32e4ed7ffbd925fa2027dcd00578514264ea'}
+  - {seq: 1, role: markers, filename: assets/KR6k0112_001.markers.yaml, hash: 'sha256:60691e2e1ef5186a28f75abe8799c3fa3289eacc32553234cac0e3c96aaca8f8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 寂調音所問經一名如來所說清淨調伏
   type: juan
   level: 1
-hash: sha256:0265a3502f8912f5d407f0e9d0fc6ed39689d1679758e2b59ac842e24d6ee530
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:57c9dfe8cdc4203bcabfde5d86cf10dc78e3fb77507c0eb1664805e8f23c9e68
