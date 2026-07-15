@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0112/v1
 canonical_location: https://kanripo.org/bkk/KR6k0112/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 寂調音所問經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0112_000.yaml, hash: 'sha256:438f9271f080329cc3ee10f2f7510ad7029ae47b29aef120cea38e48259e2ce8'}
-  - {seq: 1, filename: KR6k0112_001.yaml, hash: 'sha256:c6c0685f21c53cabaac2ea304407ff1d537d01fbf24f768387f4c9e518fe2f0f'}
+  - {seq: 1, filename: KR6k0112_001.yaml, hash: 'sha256:1b05e4bc48ca4f50fdd8cce0ec1d1ef2876874ff6b99f1988323ea8e1b58431e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0112_000.markers.yaml, hash: 'sha256:4e43ff741c0e8609b78b236a0bbd32e4ed7ffbd925fa2027dcd00578514264ea'}
-  - {seq: 1, role: markers, filename: assets/KR6k0112_001.markers.yaml, hash: 'sha256:60691e2e1ef5186a28f75abe8799c3fa3289eacc32553234cac0e3c96aaca8f8'}
+  - {seq: 1, role: markers, filename: assets/KR6k0112_001.markers.yaml, hash: 'sha256:479598536ca754ee4f7d23c4d54d65964f986ed379a40edf79492fe527f8285a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 寂調音所問經一名如來所說清淨調伏
   type: juan
   level: 1
-hash: sha256:57c9dfe8cdc4203bcabfde5d86cf10dc78e3fb77507c0eb1664805e8f23c9e68
+hash: sha256:bda58c9014eea195a53817738234fa6cd163ea4710c6a1727d0c6d9fbb7f6a29
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
